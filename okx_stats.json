@@ -1,0 +1,70 @@
+{
+  "updated_at_utc": "2026-12-26 15:03:45",
+  "account_mode": "DEMO",
+  "equity_usdt": 63975.98,
+  "available_usdt": 4954.25,
+  "metrics": {
+    "total_closed_positions": 4,
+    "tp_count": 1,
+    "sl_count": 3,
+    "be_count": 0,
+    "winrate_tp_vs_sl_pct": 25.0,
+    "strict_tp_share_pct": 25.0,
+    "actual_rr": 1.42,
+    "avg_win_usdt": 40.9,
+    "avg_loss_usdt": 28.89,
+    "profit_factor": 0.47,
+    "total_net_pnl_usdt": -45.75,
+    "total_fees_paid_usdt": 12.36
+  },
+  "positions_history": [
+    {
+      "symbol": "XRP-USDT-SWAP",
+      "side": "LONG",
+      "open_time_utc": "2026-12-25 19:59",
+      "close_time_utc": "2026-12-25 22:03",
+      "entry_price": 0.8104,
+      "exit_price": 0.8223,
+      "net_pnl_usdt": 40.9,
+      "fee_usdt": -2.07,
+      "roe_pct": 4.19,
+      "outcome": "TP"
+    },
+    {
+      "symbol": "ADA-USDT-SWAP",
+      "side": "LONG",
+      "open_time_utc": "2026-12-25 16:02",
+      "close_time_utc": "2026-12-25 17:35",
+      "entry_price": 0.1297941610606754,
+      "exit_price": 0.1288,
+      "net_pnl_usdt": -34.4,
+      "fee_usdt": -3.96,
+      "roe_pct": -2.6,
+      "outcome": "SL"
+    },
+    {
+      "symbol": "ETH-USDT-SWAP",
+      "side": "LONG",
+      "open_time_utc": "2026-12-25 12:17",
+      "close_time_utc": "2026-12-25 13:01",
+      "entry_price": 1605.0,
+      "exit_price": 1597.0,
+      "net_pnl_usdt": -21.78,
+      "fee_usdt": -2.67,
+      "roe_pct": -1.7,
+      "outcome": "SL"
+    },
+    {
+      "symbol": "SOL-USDT-SWAP",
+      "side": "SHORT",
+      "open_time_utc": "2026-12-25 09:41",
+      "close_time_utc": "2026-12-25 10:30",
+      "entry_price": 62.09,
+      "exit_price": 62.41,
+      "net_pnl_usdt": -30.48,
+      "fee_usdt": -3.66,
+      "roe_pct": -1.76,
+      "outcome": "SL"
+    }
+  ]
+}
