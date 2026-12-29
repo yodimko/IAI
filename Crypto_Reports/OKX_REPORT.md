@@ -1,10 +1,10 @@
 # OKX Algorithmic Execution Report (`okx_swing_matrix` v2.1)
-**Last Sync (UTC):** `2026-12-29 15:34:56` | **Environment:** `DEMO`
+**Last Sync (UTC):** `2026-12-29 16:45:07` | **Environment:** `DEMO`
 
 ## 1. Performance Summary (Closed Positions Only)
 | Metric | Value |
 | :--- | :--- |
-| **Current Equity** | `63,032.68 USDT` |
+| **Current Equity** | `63,049.43 USDT` |
 | **Total Closed Positions** | `12` (TP: `3` / SL: `9` / BE: `0`) |
 | **Winrate (TP vs SL)** | `25.0%` (Strict TP Share: `25.0%`) |
 | **Realized R:R Ratio** | `1 : 1.38` (Avg Win: `+51.55` / Avg Loss: `-37.39 USDT`) |
