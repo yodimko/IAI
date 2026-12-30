@@ -1,19 +1,22 @@
 # OKX Algorithmic Execution Report (`okx_swing_matrix` v2.1)
-**Last Sync (UTC):** `2026-12-29 16:45:07` | **Environment:** `DEMO`
+**Last Sync (UTC):** `2026-12-30 08:00:32` | **Environment:** `DEMO`
 
 ## 1. Performance Summary (Closed Positions Only)
 | Metric | Value |
 | :--- | :--- |
-| **Current Equity** | `63,049.43 USDT` |
-| **Total Closed Positions** | `12` (TP: `3` / SL: `9` / BE: `0`) |
-| **Winrate (TP vs SL)** | `25.0%` (Strict TP Share: `25.0%`) |
-| **Realized R:R Ratio** | `1 : 1.38` (Avg Win: `+51.55` / Avg Loss: `-37.39 USDT`) |
-| **Profit Factor** | `0.46` |
-| **Net Realized PnL** | `-181.91 USDT` (incl. fees & funding) |
+| **Current Equity** | `62,630.17 USDT` |
+| **Total Closed Positions** | `15` (TP: `4` / SL: `11` / BE: `0`) |
+| **Winrate (TP vs SL)** | `26.67%` (Strict TP Share: `26.67%`) |
+| **Realized R:R Ratio** | `1 : 1.49` (Avg Win: `+51.33` / Avg Loss: `-34.47 USDT`) |
+| **Profit Factor** | `0.54` |
+| **Net Realized PnL** | `-173.91 USDT` (incl. fees & funding) |
 
 ## 2. Recent Closed Positions (Raw Unbiased Ledger)
 | Close Time (UTC) | Symbol | Side | Entry | Exit | Net PnL (USDT) | ROE % | Result |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 19:06 | XRP-USDT-SWAP | LONG | 0.7473 | 0.7461390560165975 | -6.49 | -0.68% | **SL** |
+| 2026-12-29 19:06 | SOL-USDT-SWAP | SHORT | 60.14 | 59.08 | +50.67 | +5.05% | **TP** |
+| 2026-12-29 18:22 | ADA-USDT-SWAP | LONG | 0.1225680896777207 | 0.121 | -36.18 | -4.14% | **SL** |
 | 2026-12-29 14:34 | DOT-USDT-SWAP | LONG | 0.514 | 0.5207400493047079 | +26.64 | +3.72% | **TP** |
 | 2026-12-29 10:46 | XRP-USDT-SWAP | LONG | 0.7622 | 0.7549160519327235 | -27.26 | -3.17% | **SL** |
 | 2026-12-29 03:42 | LINK-USDT-SWAP | LONG | 7.46 | 7.702119108434383 | +87.10 | +9.42% | **TP** |
