@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-30 08:00:32",
+  "updated_at_utc": "2026-12-30 13:55:51",
   "account_mode": "DEMO",
-  "equity_usdt": 62630.17,
-  "available_usdt": 62697.26,
+  "equity_usdt": 62598.36,
+  "available_usdt": 62664.78,
   "metrics": {
     "total_closed_positions": 15,
     "tp_count": 4,
