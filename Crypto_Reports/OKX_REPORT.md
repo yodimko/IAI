@@ -1,19 +1,27 @@
 # OKX Algorithmic Execution Report (`okx_swing_matrix` v2.1)
-**Last Sync (UTC):** `2026-12-30 13:55:51` | **Environment:** `DEMO`
+**Last Sync (UTC):** `2026-12-31 07:22:02` | **Environment:** `DEMO`
 
 ## 1. Performance Summary (Closed Positions Only)
 | Metric | Value |
 | :--- | :--- |
-| **Current Equity** | `62,598.36 USDT` |
-| **Total Closed Positions** | `15` (TP: `4` / SL: `11` / BE: `0`) |
-| **Winrate (TP vs SL)** | `26.67%` (Strict TP Share: `26.67%`) |
-| **Realized R:R Ratio** | `1 : 1.49` (Avg Win: `+51.33` / Avg Loss: `-34.47 USDT`) |
-| **Profit Factor** | `0.54` |
-| **Net Realized PnL** | `-173.91 USDT` (incl. fees & funding) |
+| **Current Equity** | `62,707.50 USDT` |
+| **Total Closed Positions** | `23` (TP: `8` / SL: `15` / BE: `0`) |
+| **Winrate (TP vs SL)** | `34.78%` (Strict TP Share: `34.78%`) |
+| **Realized R:R Ratio** | `1 : 1.54` (Avg Win: `+106.19` / Avg Loss: `-69.06 USDT`) |
+| **Profit Factor** | `0.82` |
+| **Net Realized PnL** | `-186.31 USDT` (incl. fees & funding) |
 
 ## 2. Recent Closed Positions (Raw Unbiased Ledger)
 | Close Time (UTC) | Symbol | Side | Entry | Exit | Net PnL (USDT) | ROE % | Result |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 22:11 | SOL-USDT-SWAP | SHORT | 58.69 | 60.14 | -162.32 | -7.72% | **SL** |
+| 2026-12-30 22:11 | AVAX-USDT-SWAP | SHORT | 5.489771610337972 | 5.624363578528827 | -176.37 | -7.66% | **SL** |
+| 2026-12-30 22:11 | LINK-USDT-SWAP | LONG | 7.376611841052652 | 7.5191057195701845 | +211.01 | +5.49% | **TP** |
+| 2026-12-30 17:56 | LTC-USDT-SWAP | LONG | 40.119817602808425 | 39.260425677031094 | -180.07 | -6.75% | **SL** |
+| 2026-12-30 17:40 | SOL-USDT-SWAP | SHORT | 60.32 | 59.22 | +192.56 | +5.20% | **TP** |
+| 2026-12-30 17:00 | AVAX-USDT-SWAP | SHORT | 5.63154669009959 | 5.558417027924233 | +171.43 | +3.57% | **TP** |
+| 2026-12-30 16:11 | DOT-USDT-SWAP | SHORT | 0.5373341506249437 | 0.5329023982757048 | +69.24 | +2.20% | **TP** |
+| 2026-12-30 14:16 | ETH-USDT-SWAP | SHORT | 1577.99 | 1590.47 | -137.87 | -2.67% | **SL** |
 | 2026-12-29 19:06 | XRP-USDT-SWAP | LONG | 0.7473 | 0.7461390560165975 | -6.49 | -0.68% | **SL** |
 | 2026-12-29 19:06 | SOL-USDT-SWAP | SHORT | 60.14 | 59.08 | +50.67 | +5.05% | **TP** |
 | 2026-12-29 18:22 | ADA-USDT-SWAP | LONG | 0.1225680896777207 | 0.121 | -36.18 | -4.14% | **SL** |
